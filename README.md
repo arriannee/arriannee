@@ -65,6 +65,8 @@ For Martín’s birthday, I turned our WhatsApp and Instagram chats into a visua
 
 <p><a href="https://github.com/arriannee/conversational-analysis-martincito"><strong>See the notebook ↗</strong></a> &nbsp; <sub>Python · pandas · Jupyter · Matplotlib</sub></p>
 
+<p align="center"><img width="420" alt="Martín and me making peace signs in a park" src="assets/martin-y-yo.jpg"></p>
+
 <br>
 
 ### University projects
