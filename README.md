@@ -2,9 +2,9 @@
 
 <br>
 
-<img align="right" width="142" alt="Gushi, my cat, in ASCII" src="assets/gushi.png">
+<img align="right" width="240" alt="Gushi, my cat, in ASCII" src="assets/gushi.png">
 
-### Hi, I’m Arianne <sub>she/her</sub>
+### Hi,&nbsp;I’m&nbsp;Arianne <sub>she/her</sub>
 
 I study Computer Science at Universidad de Chile. I build web apps that connect the things I like to make by hand with the things I like to program.
 
@@ -89,6 +89,8 @@ For Martín’s birthday, I turned our WhatsApp and Instagram chats into a visua
 <p><a href="https://github.com/arriannee/logartimos-tarea1"><strong>Similarity search ↗</strong></a><br>Compared two ways to build an M-tree for similarity queries.</p>
 
 <p><a href="https://github.com/arriannee/cc5502-tareas/tree/tarea-1/tarea-1"><strong>2D geometry ↗</strong></a><br>Implemented points, vectors and polygons in C++17 and tested each type separately.</p>
+
+<p><strong>Undergraduate thesis</strong> &nbsp;<sub>in progress, defense pending</sub><br>Harmonizing brain MRI scans from different centers so they can be compared. The code stays private until I defend it.</p>
 
 <br>
 
