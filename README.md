@@ -1,17 +1,95 @@
-# Hi, I’m Arianne 👋
+<img src="assets/header.gif" width="100%" alt="Blue jellyfish drifting in the dark">
 
-I study computer science at the University of Chile (FCFM). I’m interested in medical imaging, computer graphics and the way data structures affect algorithm performance.
+<br>
 
-## Selected projects
+<img align="right" width="142" alt="Gushi, my cat, in ASCII" src="assets/gushi.png">
 
-| Project | What I explored |
-| --- | --- |
-| [Computational geometry](https://github.com/arriannee/cc5502-tareas/tree/tarea-2/tarea-2) | How Gift Wrapping and Graham Scan build a convex hull, with animations and timing experiments. |
-| [Shortest paths](https://github.com/arriannee/logaritmos-tarea2) | How Dijkstra’s algorithm performs with binary and Fibonacci heaps. |
-| [Metric indexing](https://github.com/arriannee/logartimos-tarea1) | Two ways to build an M-tree for similarity searches. |
+### Hi, I’m Arianne <sub>she/her</sub>
 
-I’d love to collaborate on graphics and visualization projects. [Get in touch](mailto:arianne.pena@ug.uchile.cl).
+I study Computer Science at Universidad de Chile. I build web apps that connect the things I like to make by hand with the things I like to program.
 
-Outside of coding, I enjoy painting, reading, collecting rocks and spending time with cats. 🐈
+A birthday card became a 3D garden. A tattoo sketch became a dot editor. I also work with AI coding agents to review changes and test the results locally.
 
-*Pronouns · she/her*
+<sub>Meet Gushi, my cat. I put him in charge of art direction. ✳</sub>
+
+<br clear="all">
+
+<p align="center"><em>I love drawing, painting and animating! Here’s a little animation I made of my boyfriend taking a walk. ♡</em></p>
+
+<img src="assets/paseo.gif" width="100%" alt="My hand-drawn character walking across the page">
+
+<br>
+
+### Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/arriannee/rayun-demo"><img src="assets/rayun.png" width="100%" alt="Rayün garden in bloom"></a>
+<h3><a href="https://github.com/arriannee/rayun-demo">Rayün ↗</a></h3>
+<p>Plant a flower with a private note. Guests see the garden grow, while only the owner can read the letters.</p>
+<sub>Python · PostgreSQL · Three.js</sub>
+<br><br>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/arriannee/punto-demo"><img src="assets/punto.png" width="100%" alt="A cat portrait made of dots in Punto"></a>
+<h3><a href="https://github.com/arriannee/punto-demo">Punto ↗</a></h3>
+<p>Turn a reference photo into a tattoo pattern. Adjust the density, edit individual dots and export the result as SVG or PNG.</p>
+<sub>JavaScript · Canvas · Floyd–Steinberg</sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/atlas-mineral.png" width="100%" alt="Atlas mineral suggesting malachite for a photo of a green stone">
+<h3>Atlas mineral</h3>
+<p>Take a photo of a rock and get five possible matches from 149 kinds. On 2,989 test photos, the right answer was first 69% of the time and in the top five 86% of the time.</p>
+<sub>Python · PyTorch · Flask · private repo</sub>
+<br><br>
+</td>
+<td width="50%" valign="top">
+<img src="assets/lamina-wiki.png" width="100%" alt="A poster of Apollo program images from Wikipedia in Lámina Wiki">
+<h3>Lámina Wiki</h3>
+<p>Search Wikipedia and arrange its images and captions into a poster. The layout fills the page by itself and exports at 300 dpi, ready to print.</p>
+<sub>JavaScript · Canvas · Wikipedia API · private repo</sub>
+<br><br>
+</td>
+</tr>
+</table>
+
+<br>
+
+### Our conversations in data
+
+For Martín’s birthday, I turned our WhatsApp and Instagram chats into a visual story. I wrote parsers for both export formats, matched our names across platforms and charted how our conversations changed over time, down to our favorite words and emojis.
+
+<p><a href="https://github.com/arriannee/conversational-analysis-martincito"><strong>See the notebook ↗</strong></a> &nbsp; <sub>Python · pandas · Jupyter · Matplotlib</sub></p>
+
+<br>
+
+### University projects
+
+<sub>Universidad de Chile · Algorithms &amp; Computational Geometry · C++</sub>
+
+<br>
+
+<p><a href="https://github.com/arriannee/cc5502-tareas/tree/tarea-2/tarea-2"><strong>Convex hulls ↗</strong></a><br>Two ways to wrap a set of points, animated step by step and timed against each other.</p>
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="assets/gift-wrapping.gif" width="100%" alt="Gift Wrapping checking every point to find the next edge of the hull"><br><sub>Gift Wrapping</sub></td>
+<td width="50%" align="center"><img src="assets/graham-scan.gif" width="100%" alt="Graham Scan building the hull from points sorted by angle"><br><sub>Graham Scan</sub></td>
+</tr>
+</table>
+
+<br>
+
+<p><a href="https://github.com/arriannee/logaritmos-tarea2"><strong>Shortest paths ↗</strong></a><br>Measured how switching between binary and Fibonacci heaps affects Dijkstra’s running time.</p>
+
+<p><a href="https://github.com/arriannee/logartimos-tarea1"><strong>Similarity search ↗</strong></a><br>Compared two ways to build an M-tree for similarity queries.</p>
+
+<p><a href="https://github.com/arriannee/cc5502-tareas/tree/tarea-1/tarea-1"><strong>2D geometry ↗</strong></a><br>Implemented points, vectors and polygons in C++17 and tested each type separately.</p>
+
+<br>
+
+<p align="center"><sub>✳ &nbsp; I also love reading and collecting rocks.</sub></p>
