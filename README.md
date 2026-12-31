@@ -92,7 +92,7 @@ For Martín’s birthday, I turned our WhatsApp and Instagram chats into a visua
 
 <p><a href="https://github.com/arriannee/cc5502-tareas/tree/tarea-1/tarea-1"><strong>2D geometry ↗</strong></a><br>Implemented points, vectors and polygons in C++17 and tested each type separately.</p>
 
-<p><strong>Undergraduate thesis</strong> &nbsp;<sub>in progress, defense pending</sub><br>Harmonizing brain MRI scans from different centers so they can be compared. The code stays private until I defend it.</p>
+<p><strong>Master’s thesis</strong> &nbsp;<sub>double degree · in progress, defense pending</sub><br>Harmonizing brain MRI scans from different centers so they can be compared. The code stays private until I defend it.</p>
 
 <br>
 
