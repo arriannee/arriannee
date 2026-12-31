@@ -92,4 +92,4 @@ For Martín’s birthday, I turned our WhatsApp and Instagram chats into a visua
 
 <br>
 
-<p align="center"><sub>I also love reading and collecting rocks. &nbsp;(˶ᵔ ᵕ ᵔ˶)</sub></p>
+<p align="center"><sub>I also love snow leopards, reading and collecting rocks. &nbsp;(˶ᵔ ᵕ ᵔ˶)</sub></p>
