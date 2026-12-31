@@ -10,7 +10,7 @@ I study Computer Science at Universidad de Chile. I build web apps that connect 
 
 A birthday card became a 3D garden. A tattoo sketch became a dot editor. I also work with AI coding agents to review changes and test the results locally.
 
-<sub>Meet Gushi, my cat. I put him in charge of art direction. ✳</sub>
+<sub>Meet Gushi, my cat. I put him in charge of art direction. &nbsp;(=^･ω･^=)</sub>
 
 <br clear="all">
 
@@ -92,4 +92,4 @@ For Martín’s birthday, I turned our WhatsApp and Instagram chats into a visua
 
 <br>
 
-<p align="center"><sub>✳ &nbsp; I also love reading and collecting rocks.</sub></p>
+<p align="center"><sub>I also love reading and collecting rocks. &nbsp;(˶ᵔ ᵕ ᵔ˶)</sub></p>
