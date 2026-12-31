@@ -6,7 +6,7 @@
 
 ### Hi,&nbsp;I’m&nbsp;Arianne <sub>she/her</sub>
 
-I study Computer Science at Universidad de Chile. I build web apps that connect the things I like to make by hand with the things I like to program.
+I’m pursuing a double degree at Universidad de Chile: Computer Science Engineering and a Master’s in Computer Science. I build web apps that connect the things I like to make by hand with the things I like to program.
 
 A birthday card became a 3D garden. A tattoo sketch became a dot editor. I also work with AI coding agents to review changes and test the results locally.
 
